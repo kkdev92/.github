@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new feature or a way to make an existing feature easier to use.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing, read [the project guide](https://github.com/kkdev92/.github/blob/main/README.md#project-guides) in the affected repository. It also explains where to send suggestions that involve more than one project.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: Describe what you're trying to do and which parts are difficult or take extra time with the current version.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would help?
+      description: What would you like to be able to do, or how could an existing feature work better for you? A description of the outcome is enough.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: If you have a workaround or any constraints in your environment that would help explain the request, please share them here.

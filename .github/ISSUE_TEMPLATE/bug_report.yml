@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a problem you ran into while using this project.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Before filing, read the reporting section of [the project guide](https://github.com/kkdev92/.github/blob/main/README.md#project-guides) in the affected repository. Its README links to the guide. A small example with made-up data is often enough. Before posting, please remove any credentials or personal information from your report, including logs and screenshots.
+
+        To report a security vulnerability privately, please follow the [security policy](https://github.com/kkdev92/.github/blob/main/SECURITY.md).
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: When does the problem occur?
+      description: List the steps if you can. If the problem happens only sometimes or you’re unsure how to reproduce it, describe what you were doing when it happened.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: If the version is unknown, say so. Otherwise, include the version of the extension, package, or firmware you used. Mention any relevant details about your operating system, editor, runtime, or device.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Logs, screenshots, or other details
+      description: If an error message, log, screenshot, or configuration would help explain the problem, please share just the relevant part.

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to report a vulnerability privately
+    url: https://github.com/kkdev92/.github/blob/main/SECURITY.md
+    about: First check the affected project’s PROJECT_GUIDE.md for its private reporting channel.
